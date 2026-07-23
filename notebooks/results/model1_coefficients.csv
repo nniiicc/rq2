@@ -1,0 +1,8 @@
+,mean,sd,ci_low,ci_high,significant,memo_glmmTMB
+Intercept,-2.7328,0.3207,-3.3567,-1.9565,True,-2.827696
+incumbency_status[Incumbent],-0.243,0.032,-0.306,-0.183,True,-0.244107
+incumbency_status[Open],-0.083,0.037,-0.157,-0.012,True,-0.087134
+party[Republican],0.055,0.025,0.008,0.105,True,0.055312
+required_compliance[Disclosure],0.053,0.031,-0.006,0.115,False,0.058415
+required_compliance[Prohibition],0.137,0.059,0.025,0.258,True,0.143684
+log_funding,0.018,0.005,0.009,0.028,True,0.018175

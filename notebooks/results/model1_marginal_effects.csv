@@ -1,0 +1,7 @@
+contrast,effect_pct_points,ci_low,ci_high,significant
+Incumbent vs challenger,-1.386,-1.767,-1.012,True
+Open seat vs challenger,-0.511,-0.952,-0.083,True
+Republican vs Democrat,0.307,0.025,0.569,True
+Disclosure law vs no law,0.301,-0.036,0.617,False
+Prohibition law vs no law,0.822,0.177,1.574,True
+10x the funding,0.232,0.099,0.36,True

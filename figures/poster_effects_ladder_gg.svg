@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='648.00pt' height='331.20pt' viewBox='0 0 648.00 331.20'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw2NDguMDB8MC4wMHwzMzEuMjA='>
+    <rect x='0.00' y='0.00' width='648.00' height='331.20' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw2NDguMDB8MC4wMHwzMzEuMjA=)'>
+<rect x='0.00' y='0.00' width='648.00' height='331.20' style='stroke-width: 1.36; stroke: none; fill: #FFFFFF;' />
+</g>
+<defs>
+  <clipPath id='cpMTg4LjY0fDYzNC4wNXw5Ljk2fDI4Mi43OA=='>
+    <rect x='188.64' y='9.96' width='445.41' height='272.82' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMTg4LjY0fDYzNC4wNXw5Ljk2fDI4Mi43OA==)'>
+<polyline points='257.82,282.78 257.82,9.96 ' style='stroke-width: 0.85; stroke: #E1E0D9; stroke-linecap: butt;' />
+<polyline points='338.62,282.78 338.62,9.96 ' style='stroke-width: 0.85; stroke: #E1E0D9; stroke-linecap: butt;' />
+<polyline points='419.43,282.78 419.43,9.96 ' style='stroke-width: 0.85; stroke: #E1E0D9; stroke-linecap: butt;' />
+<polyline points='500.24,282.78 500.24,9.96 ' style='stroke-width: 0.85; stroke: #E1E0D9; stroke-linecap: butt;' />
+<polyline points='581.04,282.78 581.04,9.96 ' style='stroke-width: 0.85; stroke: #E1E0D9; stroke-linecap: butt;' />
+<line x1='419.43' y1='282.78' x2='419.43' y2='9.96' style='stroke-width: 1.49; stroke: #C3C2B7; stroke-linecap: butt;' />
+<line x1='276.64' y1='36.36' x2='337.65' y2='36.36' style='stroke-width: 3.20; stroke: #184F95;' />
+<line x1='433.73' y1='80.37' x2='546.62' y2='80.37' style='stroke-width: 2.13; stroke: #2A78D6;' />
+<line x1='342.50' y1='124.37' x2='412.72' y2='124.37' style='stroke-width: 2.13; stroke: #2A78D6;' />
+<line x1='421.45' y1='168.37' x2='465.41' y2='168.37' style='stroke-width: 2.13; stroke: #2A78D6;' />
+<line x1='416.52' y1='212.37' x2='469.29' y2='212.37' style='stroke-width: 2.13; stroke: #898781;' />
+<line x1='427.43' y1='256.38' x2='448.52' y2='256.38' style='stroke-width: 2.13; stroke: #2A78D6;' />
+<circle cx='307.43' cy='36.36' r='5.90' style='stroke-width: 1.98; stroke: #184F95; fill: #184F95;' />
+<circle cx='485.85' cy='80.37' r='4.62' style='stroke-width: 1.98; stroke: #2A78D6; fill: #2A78D6;' />
+<circle cx='378.14' cy='124.37' r='4.62' style='stroke-width: 1.98; stroke: #2A78D6; fill: #2A78D6;' />
+<circle cx='444.24' cy='168.37' r='4.62' style='stroke-width: 1.98; stroke: #2A78D6; fill: #2A78D6;' />
+<circle cx='443.75' cy='212.37' r='4.62' style='stroke-width: 1.98; stroke: #898781; fill: #FFFFFF;' />
+<circle cx='438.18' cy='256.38' r='4.62' style='stroke-width: 1.98; stroke: #2A78D6; fill: #2A78D6;' />
+<text x='270.18' y='40.84' text-anchor='end' style='font-size: 12.52px; font-weight: bold;fill: #184F95; font-family: "Arial";' textLength='43.81px' lengthAdjust='spacingAndGlyphs'>-1.4 pts</text>
+<text x='553.08' y='84.85' style='font-size: 12.52px;fill: #2A78D6; font-family: "Arial";' textLength='44.89px' lengthAdjust='spacingAndGlyphs'>+0.8 pts</text>
+<text x='336.04' y='128.85' text-anchor='end' style='font-size: 12.52px;fill: #2A78D6; font-family: "Arial";' textLength='41.75px' lengthAdjust='spacingAndGlyphs'>-0.5 pts</text>
+<text x='471.87' y='172.85' style='font-size: 12.52px;fill: #2A78D6; font-family: "Arial";' textLength='44.89px' lengthAdjust='spacingAndGlyphs'>+0.3 pts</text>
+<text x='475.75' y='216.85' style='font-size: 12.52px;fill: #898781; font-family: "Arial";' textLength='80.39px' lengthAdjust='spacingAndGlyphs'>+0.3 pts  (n.s.)</text>
+<text x='454.98' y='260.86' style='font-size: 12.52px;fill: #2A78D6; font-family: "Arial";' textLength='44.89px' lengthAdjust='spacingAndGlyphs'>+0.2 pts</text>
+</g>
+<g clip-path='url(#cpMC4wMHw2NDguMDB8MC4wMHwzMzEuMjA=)'>
+<text x='182.37' y='261.21' text-anchor='end' style='font-size: 13.50px;fill: #0B0B0B; font-family: "Arial";' textLength='75.50px' lengthAdjust='spacingAndGlyphs'>Funding ×10</text>
+<text x='182.37' y='217.21' text-anchor='end' style='font-size: 13.50px;fill: #0B0B0B; font-family: "Arial";' textLength='175.61px' lengthAdjust='spacingAndGlyphs'>Disclosure law  (vs no AI law)</text>
+<text x='182.37' y='173.20' text-anchor='end' style='font-size: 13.50px;fill: #0B0B0B; font-family: "Arial";' textLength='159.89px' lengthAdjust='spacingAndGlyphs'>Republican  (vs Democrat)</text>
+<text x='182.37' y='129.20' text-anchor='end' style='font-size: 13.50px;fill: #0B0B0B; font-family: "Arial";' textLength='158.42px' lengthAdjust='spacingAndGlyphs'>Open seat  (vs challenger)</text>
+<text x='182.37' y='85.20' text-anchor='end' style='font-size: 13.50px;fill: #0B0B0B; font-family: "Arial";' textLength='176.39px' lengthAdjust='spacingAndGlyphs'>Prohibition law  (vs no AI law)</text>
+<text x='182.37' y='41.20' text-anchor='end' style='font-size: 13.50px;fill: #0B0B0B; font-family: "Arial";' textLength='159.17px' lengthAdjust='spacingAndGlyphs'>Incumbent  (vs challenger)</text>
+<polyline points='188.64,282.78 634.05,282.78 ' style='stroke-width: 1.07; stroke: #C3C2B7; stroke-linecap: butt;' />
+<text x='257.82' y='297.29' text-anchor='middle' style='font-size: 11.50px;fill: #898781; font-family: "Arial";' textLength='10.22px' lengthAdjust='spacingAndGlyphs'>-2</text>
+<text x='338.62' y='297.29' text-anchor='middle' style='font-size: 11.50px;fill: #898781; font-family: "Arial";' textLength='10.22px' lengthAdjust='spacingAndGlyphs'>-1</text>
+<text x='419.43' y='297.29' text-anchor='middle' style='font-size: 11.50px;fill: #898781; font-family: "Arial";' textLength='6.39px' lengthAdjust='spacingAndGlyphs'>0</text>
+<text x='500.24' y='297.29' text-anchor='middle' style='font-size: 11.50px;fill: #898781; font-family: "Arial";' textLength='6.39px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='581.04' y='297.29' text-anchor='middle' style='font-size: 11.50px;fill: #898781; font-family: "Arial";' textLength='6.39px' lengthAdjust='spacingAndGlyphs'>2</text>
+<text x='411.35' y='318.61' text-anchor='middle' style='font-size: 12.50px;fill: #52514E; font-family: "Arial";' textLength='100.77px' lengthAdjust='spacingAndGlyphs'>Percentage points</text>
+</g>
+</g>
+</svg>

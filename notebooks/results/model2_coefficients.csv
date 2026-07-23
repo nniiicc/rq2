@@ -1,0 +1,14 @@
+,mean,sd,ci_low,ci_high,significant
+Intercept,-2.615,0.311,-3.243,-1.893,True
+incumbency_status[Incumbent],-0.235,0.035,-0.299,-0.163,True
+incumbency_status[Open],-0.07,0.04,-0.15,0.006,False
+party[Republican],0.055,0.025,0.006,0.103,True
+required_compliance[Disclosure],0.052,0.03,-0.007,0.11,False
+required_compliance[Prohibition],0.142,0.057,0.031,0.255,True
+log_funding_c,0.018,0.008,0.002,0.032,True
+log_funding_c:incumbency_status[Incumbent],0.001,0.011,-0.022,0.022,False
+log_funding_c:incumbency_status[Open],-0.012,0.012,-0.036,0.012,False
+log_funding_c:race_type_binary[US Legislature],0.009,0.014,-0.02,0.036,False
+"incumbency_status:race_type_binary[Challenger, US Legislature]",0.178,0.063,0.049,0.297,True
+"incumbency_status:race_type_binary[Incumbent, US Legislature]",0.111,0.083,-0.048,0.276,False
+"incumbency_status:race_type_binary[Open, US Legislature]",0.057,0.119,-0.176,0.288,False
